@@ -8,7 +8,7 @@ Manufacturing / shipment progress:
 - [ ] - PCB with top parts assembly tested
 - [x] - (female) molex board connectors delivered
 - [ ] - (female) molex board connectors soldered
-- [ ] - chiplet delivered
+- [X] - chiplet delivered
 - [ ] - chiplet soldering
 - [x] - (male) molex cables delivered
 - [ ] - (male) molex cables soldered
